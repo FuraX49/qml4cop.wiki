@@ -31,9 +31,12 @@ printerPort=/dev/octoprint_1
 ```
 
 
-
-
-
 In "OctoPrint  Settings" and "Access Control" add a user, after change it password for active the user apiKey. 
 
-When done  complete OctoPrint section whith the  username & userkey
+When done  complete OctoPrint section whith the  username & userkey.
+printerprofile is the identifier not the name of "Printer Profiles"!
+url can be a remote ip (ex:192.168.0.24:5000).
+
+In the Printer profil section adjust the T°  the printerPort & fanNb.
+
+In window section you an adjust screen resolution and orientation.
